@@ -2,8 +2,8 @@
 
 ## Student Details
 
-- **Name:** Shailesh Kumar Gupta
-- **ERP Number:** RU-25-11326
+- **Name:** Anmol Dubey
+- **ERP Number:** RU-25-11812
 - **Programme:** B.Tech Computer Science and Engineering CyberSecurity
 - **Semester:** 3rd Semester
 - **University:** Rungta International Skills University
